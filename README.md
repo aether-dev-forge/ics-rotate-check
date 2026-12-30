@@ -1,0 +1,1 @@
+Fetches a remote ICS schedule over HTTP, runs line-buffered logrotate dry-run checks for scheduled maintenance windows, and emits Prometheus metrics.
